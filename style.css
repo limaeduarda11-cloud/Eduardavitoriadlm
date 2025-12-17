@@ -1,0 +1,55 @@
+body {
+    background-color: rgb(82, 19, 82); /* cor de fundo */
+    color:azure; /*cor da letra */
+  margin: 0px; /* espaço antes da borda */
+  font-family: "Chakra Petch", sans-serif;
+}
+header {
+    border-bottom: solid 2px white;
+    padding: 20px; /* espaçamento depois da borda e antes do conteúdo */
+    font-size: 32px;
+    color: aliceblue;
+}
+
+.chamada {
+    background-color: #0c0622;
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto{
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 35px;
+}
+img {
+  height: 130px
+ }
+.categoria-videos {
+    display: flex;
+     overflow-x: auto;
+     gap: 20px;
+     
+
+.categoria-videos img {
+    opacity 0.5;
+    height: 130px
+}
+
+.categoria-videos img:hover {
+    opacity 1.0;
+    border: 1px rgb(233, 24, 59);
+
+    }
+
+.categoria h2 {
+    color:rgb(8, 58, 124);
+}
+p {
+    color: aqua;
+    font-size: 20px;
+}
